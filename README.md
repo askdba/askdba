@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:00758F,50:0B4F6C,100:F29111&text=Alkin%20Tezuysal&fontColor=ffffff&fontSize=56&fontAlignY=36&desc=Open%20Source%20Database%20Evangelist&descAlignY=58&descSize=20&animation=fadeIn" alt="Alkin Tezuysal — Open Source Database Evangelist" width="100%" />
 
-<a href="https://askdba.net">
+<a href="https://askdba.net/about">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3200&pause=900&color=F29111&center=true&vCenter=true&width=640&lines=Born+to+Sail%2C+Forced+to+Work+%E2%9B%B5;Vector+search%2C+inside+MySQL;MySQL+%2B+AI+agents+via+MCP;Author+%C2%B7+Speaker+%C2%B7+Oracle+ACE+Pro" alt="Born to Sail, Forced to Work" />
 </a>
 
