@@ -89,7 +89,7 @@ More at **[askdba.net](https://askdba.net)** →
 
 <img src="https://streak-stats.demolab.com?user=askdba&hide_border=true&background=00000000&ring=F29111&fire=F29111&currStreakLabel=F29111&currStreakNum=00A3C4&sideNums=00A3C4&sideLabels=00A3C4&dates=8B949E" alt="GitHub streak" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=askdba&bg_color=00000000&color=00A3C4&line=F29111&point=00A3C4&area=true&area_color=F29111&hide_border=true&custom_title=Contribution%20graph" alt="Contribution graph" width="100%" />
+<img src="https://ghchart.rshah.org/F29111/askdba" alt="Contribution calendar for the past year" width="100%" />
 
 </div>
 
