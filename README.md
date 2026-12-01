@@ -19,7 +19,7 @@
 
 I'm **Alkin**, a database person based in **Istanbul** 🇹🇷 who has spent a career running, tuning, and talking about open source databases — MySQL above all.
 
-- 🧭 Co-founder of **[MyVector](https://github.com/askdba/myvector)** — native vector storage and search for MySQL
+- 🧭 Founder of **[MyVector](https://github.com/askdba/myvector)** — native vector storage and search for MySQL
 - 🤖 Author of **[mysql-mcp-server](https://github.com/askdba/mysql-mcp-server)** — a Model Context Protocol server for MySQL, written in Go
 - 📚 Co-author of **MySQL Cookbook, 4th Edition** (O'Reilly) and **Database Design and Modeling with PostgreSQL and MySQL** (Packt)
 - 🏅 **Oracle ACE Pro**, **MySQL Rockstar** and **MySQL Contributor**
