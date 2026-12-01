@@ -19,7 +19,7 @@
 
 I'm **Alkin**, a database person based in **Istanbul** 🇹🇷 who has spent a career running, tuning, and talking about open source databases — MySQL above all.
 
-- 🧭 Founder of **[MyVector](https://github.com/askdba/myvector)** — native vector storage and search for MySQL
+- 🧭 Founder of **[MyVector](https://myvector.online)** — native vector storage and search for MySQL
 - 🤖 Author of **[mysql-mcp-server](https://github.com/askdba/mysql-mcp-server)** — a Model Context Protocol server for MySQL, written in Go
 - 📚 Co-author of **MySQL Cookbook, 4th Edition** (O'Reilly) and **Database Design and Modeling with PostgreSQL and MySQL** (Packt)
 - 🏅 **Oracle ACE Pro**, **MySQL Rockstar** and **MySQL Contributor**
@@ -38,7 +38,7 @@ I'm **Alkin**, a database person based in **Istanbul** 🇹🇷 who has spent a 
         <img src="https://img.shields.io/github/v/release/askdba/myvector?style=flat-square&color=00758F&label=release" alt="release" />
         <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
       </p>
-      <p><a href="https://myvector.online">myvector.online →</a></p>
+      <p><a href="https://github.com/askdba/myvector">GitHub repo →</a></p>
     </td>
     <td width="50%" valign="top">
       <h3>🔌 <a href="https://github.com/askdba/mysql-mcp-server">mysql-mcp-server</a></h3>
