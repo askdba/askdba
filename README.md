@@ -10,7 +10,7 @@
   <a href="https://askdba.net/blog"><img src="https://img.shields.io/badge/Blog-askdba.net-F29111?style=for-the-badge&logo=wordpress&logoColor=white" alt="Blog" /></a>
   <a href="https://www.linkedin.com/in/askdba/"><img src="https://img.shields.io/badge/LinkedIn-askdba-0A66C2?style=for-the-badge&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://x.com/ask_dba"><img src="https://img.shields.io/badge/X-@ask__dba-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
-  <a href="https://github.com/askdba/myvector"><img src="https://img.shields.io/badge/MyVector-GitHub-00758F?style=for-the-badge&logo=github&logoColor=white" alt="MyVector on GitHub" /></a>
+  <a href="https://myvector.online"><img src="https://img.shields.io/badge/MyVector-myvector.online-00758F?style=for-the-badge&logo=mysql&logoColor=white" alt="MyVector" /></a>
 </p>
 
 </div>
