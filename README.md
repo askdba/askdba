@@ -56,11 +56,11 @@ I'm **Alkin**, a database person based in **Istanbul** 🇹🇷 who has spent a 
 ## ✍️ Recently on the blog
 
 <!-- BLOG-POST-LIST:START -->
+- [MCP inside MySQL: mysql-mcp-components 1.0.0 and mysql-mcp-server 1.9.0](https://askdba.net/mcp-inside-mysql-mysql-mcp-components-1-0-0-and-mysql-mcp-server-1-9-0/)
 - [Vector search in MySQL: from a plugin to the top of the Contributor Summit agenda](https://askdba.net/vector-search-in-mysql-from-a-plugin-to-the-top-of-the-contributor-summit-agenda/)
 - [MySQL MCP Server v1.8.0 is out](https://askdba.net/mysql-mcp-server-v1-8-0-is-out/)
 - [How fast is vector search inside MySQL?](https://askdba.net/how-fast-is-vector-search-inside-mysql/)
 - [Movie Finder: semantic search over 1M films, inside MySQL](https://askdba.net/movie-finder-semantic-search-over-1m-films-inside-mysql/)
-- [MyVector v1.26.9: Keeping Up With MySQL Innovation](https://askdba.net/myvector-v1-26-9-keeping-up-with-mysql-innovation/)
 <!-- BLOG-POST-LIST:END -->
 
 More at **[askdba.net](https://askdba.net)** →
